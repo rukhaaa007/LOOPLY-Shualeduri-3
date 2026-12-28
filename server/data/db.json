@@ -1,0 +1,640 @@
+{
+  "users": [
+    {
+      "id": "u-admin",
+      "name": "RUXA1AA",
+      "email": "admin@looply.app",
+      "passwordHash": "$2a$10$UjP9z5NmUK/Oy6R8t13pUum4sDg/FlwC7Lr3hyQRXYDVOREXIOKyS",
+      "role": "admin",
+      "avatar": "",
+      "location": "Tbilisi",
+      "createdAt": "2026-12-26T22:49:00.807Z",
+      "username": "RUXA1AA"
+    },
+    {
+      "id": "u-1",
+      "name": "გიორგი რუხაია",
+      "email": "giorgi@looply.app",
+      "passwordHash": "$2a$10$luSYcY3HCF.3Un5u386Pr.ByEdSDpRpsZIAli68yQvksArWBSR7wW",
+      "role": "user",
+      "avatar": "",
+      "location": "Tbilisi",
+      "createdAt": "2026-12-27T03:49:00.807Z",
+      "username": "გიორგი რუხაია"
+    },
+    {
+      "id": "u-2",
+      "name": "Mariam Lomidze",
+      "email": "mariam@looply.app",
+      "passwordHash": "$2a$10$luSYcY3HCF.3Un5u386Pr.ByEdSDpRpsZIAli68yQvksArWBSR7wW",
+      "role": "user",
+      "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&q=80",
+      "location": "Batumi",
+      "createdAt": "2026-12-27T08:49:00.807Z"
+    },
+    {
+      "id": "u-3",
+      "name": "Luka Maisuradze",
+      "email": "luka@looply.app",
+      "passwordHash": "$2a$10$luSYcY3HCF.3Un5u386Pr.ByEdSDpRpsZIAli68yQvksArWBSR7wW",
+      "role": "user",
+      "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80",
+      "location": "Tbilisi",
+      "createdAt": "2026-12-27T13:49:00.807Z"
+    },
+    {
+      "id": "u-4",
+      "name": "Elene Tsiklauri",
+      "email": "elene@looply.app",
+      "passwordHash": "$2a$10$luSYcY3HCF.3Un5u386Pr.ByEdSDpRpsZIAli68yQvksArWBSR7wW",
+      "role": "user",
+      "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80",
+      "location": "Kutaisi",
+      "createdAt": "2026-12-27T18:49:00.807Z"
+    }
+  ],
+  "items": [
+    {
+      "id": "i-1",
+      "ownerId": "u-1",
+      "title": "Sony WH-1000XM4 Wireless Headphones",
+      "category": "electronics",
+      "type": "rent",
+      "price": 18,
+      "currency": "GEL",
+      "condition": "like_new",
+      "color": "black",
+      "location": "Tbilisi, Vake",
+      "description": "Premium noise-canceling headphones with hard travel case and USB-C charging cable. Great for flights and deep focus.",
+      "images": [
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=80"
+      ],
+      "isDemo": true,
+      "status": "active",
+      "createdAt": "2026-12-28T14:39:00.807Z"
+    },
+    {
+      "id": "i-2",
+      "ownerId": "u-2",
+      "title": "Apple MacBook Pro 14\" M2",
+      "category": "computers",
+      "type": "rent",
+      "price": 65,
+      "currency": "GEL",
+      "condition": "like_new",
+      "color": "gray",
+      "location": "Tbilisi, Saburtalo",
+      "description": "16GB RAM, 512GB SSD Space Gray MacBook Pro available for short-term project or travel rental with MagSafe charger.",
+      "images": [
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=900&q=80"
+      ],
+      "isDemo": true,
+      "status": "active",
+      "createdAt": "2026-12-28T14:27:00.807Z"
+    },
+    {
+      "id": "i-3",
+      "ownerId": "u-3",
+      "title": "iPhone 15 Pro 256GB Natural Titanium",
+      "category": "phones",
+      "type": "swap",
+      "price": 0,
+      "currency": "GEL",
+      "condition": "like_new",
+      "color": "gray",
+      "location": "Tbilisi, Vera",
+      "description": "Mint condition iPhone 15 Pro, 98% battery health. Open to swapping for a mirrorless camera kit or ultrabook.",
+      "images": [
+        "https://images.unsplash.com/photo-1695048133142-1a20484d2569?auto=format&fit=crop&w=900&q=80"
+      ],
+      "isDemo": true,
+      "status": "active",
+      "createdAt": "2026-12-28T14:14:00.807Z"
+    },
+    {
+      "id": "i-4",
+      "ownerId": "u-4",
+      "title": "Keychron K2 Mechanical Keyboard",
+      "category": "computers",
+      "type": "borrow",
+      "price": 0,
+      "currency": "GEL",
+      "condition": "good",
+      "color": "black",
+      "location": "Kutaisi, Center",
+      "description": "Wireless Bluetooth mechanical keyboard with Brown tactile switches and Mac/Windows keycaps. Borrow up to 7 days.",
+      "images": [
+        "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=900&q=80"
+      ],
+      "isDemo": true,
+      "status": "active",
+      "createdAt": "2026-12-28T14:01:00.807Z"
+    },
+    {
+      "id": "i-5",
+      "ownerId": "u-1",
+      "title": "Scandinavian Oak Lounge Chair",
+      "category": "furniture",
+      "type": "share",
+      "price": 0,
+      "currency": "GEL",
+      "condition": "like_new",
+      "color": "beige",
+      "location": "Tbilisi, Sololaki",
+      "description": "Minimalist solid oak armchair with linen cushions. Available for photo shoots, staging, or temporary home office setup.",
+      "images": [
+        "https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&w=900&q=80"
+      ],
+      "isDemo": true,
+      "status": "active",
+      "createdAt": "2026-12-28T13:49:00.807Z"
+    },
+    {
+      "id": "i-6",
+      "ownerId": "u-2",
+      "title": "Vintage Polaroid Now+ Camera",
+      "category": "electronics",
+      "type": "swap",
+      "price": 0,
+      "currency": "GEL",
+      "condition": "good",
+      "color": "white",
+      "location": "Batumi, Boulevard",
+      "description": "Classic instant film camera in great working order. Looking to swap for a studio tripod or portable LED light.",
+      "images": [
+        "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=900&q=80"
+      ],
+      "isDemo": true,
+      "status": "active",
+      "createdAt": "2026-12-28T13:34:00.807Z"
+    },
+    {
+      "id": "i-7",
+      "ownerId": "u-3",
+      "title": "Trek FX 2 City Commuter Bicycle",
+      "category": "sports",
+      "type": "share",
+      "price": 0,
+      "currency": "GEL",
+      "condition": "good",
+      "color": "green",
+      "location": "Tbilisi, Saburtalo",
+      "description": "Lightweight aluminum hybrid bike for weekend neighborhood rides. Lock and helmet included.",
+      "images": [
+        "https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&w=900&q=80"
+      ],
+      "isDemo": true,
+      "status": "active",
+      "createdAt": "2026-12-28T13:19:00.807Z"
+    },
+    {
+      "id": "i-8",
+      "ownerId": "u-1",
+      "title": "Bosch 18V Cordless Drill Kit",
+      "category": "tools",
+      "type": "borrow",
+      "price": 0,
+      "currency": "GEL",
+      "condition": "like_new",
+      "color": "blue",
+      "location": "Tbilisi, Vera",
+      "description": "Compact brushless drill with two batteries, fast charger, and 32-piece bit case. Free to borrow for home repairs.",
+      "images": [
+        "https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=900&q=80"
+      ],
+      "isDemo": true,
+      "status": "active",
+      "createdAt": "2026-12-28T13:04:00.807Z"
+    },
+    {
+      "id": "i-9",
+      "ownerId": "u-4",
+      "title": "Patagonia Waterproof Rain Jacket (M)",
+      "category": "clothing",
+      "type": "borrow",
+      "price": 0,
+      "currency": "GEL",
+      "condition": "like_new",
+      "color": "blue",
+      "location": "Kutaisi, Bagrati",
+      "description": "Breathable 3-layer shell jacket, ideal for hiking trips in Svaneti or Kazbegi. Available for weekend borrowing.",
+      "images": [
+        "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=80"
+      ],
+      "isDemo": true,
+      "status": "active",
+      "createdAt": "2026-12-28T12:49:00.807Z"
+    },
+    {
+      "id": "i-10",
+      "ownerId": "u-2",
+      "title": "Clean Code & Design Patterns Book Bundle",
+      "category": "books",
+      "type": "giveaway",
+      "price": 0,
+      "currency": "GEL",
+      "condition": "good",
+      "color": "white",
+      "location": "Batumi, Old Town",
+      "description": "Three essential software engineering hardcover books in English. Giving away free to a student or junior developer.",
+      "images": [
+        "https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=900&q=80"
+      ],
+      "isDemo": true,
+      "status": "active",
+      "createdAt": "2026-12-28T12:34:00.807Z"
+    },
+    {
+      "id": "i-11",
+      "ownerId": "u-1",
+      "title": "Minimalist Wooden Standing Desk",
+      "category": "furniture",
+      "type": "rent",
+      "price": 25,
+      "currency": "GEL",
+      "condition": "new",
+      "color": "brown",
+      "location": "Tbilisi, Chugureti",
+      "description": "140x70cm solid walnut desktop with dual-motor height adjustment. Available for monthly remote-work rental.",
+      "images": [
+        "https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&fit=crop&w=900&q=80"
+      ],
+      "isDemo": true,
+      "status": "active",
+      "createdAt": "2026-12-28T12:19:00.807Z"
+    },
+    {
+      "id": "i-12",
+      "ownerId": "u-3",
+      "title": "Samsung Galaxy S24 Ultra 512GB",
+      "category": "phones",
+      "type": "rent",
+      "price": 40,
+      "currency": "GEL",
+      "condition": "new",
+      "color": "black",
+      "location": "Tbilisi, Mtatsminda",
+      "description": "Flagship smartphone with S-Pen and 200MP camera. Ideal for creators filming events or testing mobile apps.",
+      "images": [
+        "https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?auto=format&fit=crop&w=900&q=80"
+      ],
+      "isDemo": true,
+      "status": "active",
+      "createdAt": "2026-12-28T12:04:00.807Z"
+    },
+    {
+      "id": "i-13",
+      "ownerId": "u-2",
+      "title": "Nordic Ceramic Tea & Coffee Set",
+      "category": "home",
+      "type": "giveaway",
+      "price": 0,
+      "currency": "GEL",
+      "condition": "good",
+      "color": "beige",
+      "location": "Batumi, Old Town",
+      "description": "Handcrafted stoneware teapot and four matching cups. Giving away for free while decluttering.",
+      "images": [
+        "https://images.unsplash.com/photo-1563822249366-3efb23b8e0c9?auto=format&fit=crop&w=900&q=80"
+      ],
+      "isDemo": true,
+      "status": "active",
+      "createdAt": "2026-12-28T11:49:00.807Z"
+    },
+    {
+      "id": "i-14",
+      "ownerId": "u-4",
+      "title": "Dell UltraSharp 27\" 4K USB-C Monitor",
+      "category": "computers",
+      "type": "rent",
+      "price": 22,
+      "currency": "GEL",
+      "condition": "like_new",
+      "color": "black",
+      "location": "Tbilisi, Vake",
+      "description": "Color-calibrated IPS 4K display with 90W USB-C power delivery. Perfect for designers and visiting remote workers.",
+      "images": [
+        "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=900&q=80"
+      ],
+      "isDemo": true,
+      "status": "active",
+      "createdAt": "2026-12-28T11:34:00.807Z"
+    },
+    {
+      "id": "i-15",
+      "ownerId": "u-1",
+      "title": "2-Person Ultralight Camping Tent",
+      "category": "sports",
+      "type": "rent",
+      "price": 20,
+      "currency": "GEL",
+      "condition": "good",
+      "color": "green",
+      "location": "Tbilisi, Didube",
+      "description": "Waterproof 3-season trekking tent weighing just 2.1 kg. Ready for mountain trails across Georgia.",
+      "images": [
+        "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=900&q=80"
+      ],
+      "isDemo": true,
+      "status": "active",
+      "createdAt": "2026-12-28T11:19:00.807Z"
+    },
+    {
+      "id": "i-16",
+      "ownerId": "u-3",
+      "title": "Oversized Wool Trench Coat (L)",
+      "category": "clothing",
+      "type": "swap",
+      "price": 0,
+      "currency": "GEL",
+      "condition": "like_new",
+      "color": "beige",
+      "location": "Tbilisi, Rustaveli",
+      "description": "Warm tailored wool-blend coat worn twice. Looking to swap for winter boots or a minimalist leather bag.",
+      "images": [
+        "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=900&q=80"
+      ],
+      "isDemo": true,
+      "status": "active",
+      "createdAt": "2026-12-28T11:04:00.807Z"
+    },
+    {
+      "id": "i-17",
+      "ownerId": "u-2",
+      "title": "Architecture & Urban Design Monograph",
+      "category": "books",
+      "type": "share",
+      "price": 0,
+      "currency": "GEL",
+      "condition": "new",
+      "color": "white",
+      "location": "Tbilisi, Vera",
+      "description": "Large-format photography and urban planning book. Happy to share with architecture students.",
+      "images": [
+        "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=900&q=80"
+      ],
+      "isDemo": true,
+      "status": "active",
+      "createdAt": "2026-12-28T10:49:00.807Z"
+    },
+    {
+      "id": "i-18",
+      "ownerId": "u-4",
+      "title": "Mid-Century Velvet Sofa (3-Seater)",
+      "category": "furniture",
+      "type": "giveaway",
+      "price": 0,
+      "currency": "GEL",
+      "condition": "fair",
+      "color": "green",
+      "location": "Kutaisi, Center",
+      "description": "Comfortable emerald velvet sofa with wooden legs. Free pickup from ground floor apartment.",
+      "images": [
+        "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=80"
+      ],
+      "isDemo": true,
+      "status": "active",
+      "createdAt": "2026-12-28T10:34:00.807Z"
+    },
+    {
+      "id": "i-19",
+      "ownerId": "u-1",
+      "title": "Sony Alpha a7 III Mirrorless Kit",
+      "category": "electronics",
+      "type": "rent",
+      "price": 55,
+      "currency": "GEL",
+      "condition": "like_new",
+      "color": "black",
+      "location": "Tbilisi, Vake",
+      "description": "Full-frame 24MP camera with 28-70mm lens, 2 batteries, and 128GB SD card. Great for events and portraits.",
+      "images": [
+        "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=80"
+      ],
+      "isDemo": true,
+      "status": "active",
+      "createdAt": "2026-12-28T10:19:00.807Z"
+    },
+    {
+      "id": "i-20",
+      "ownerId": "u-3",
+      "title": "Acoustic Guitar Yamaha F310",
+      "category": "other",
+      "type": "borrow",
+      "price": 0,
+      "currency": "GEL",
+      "condition": "good",
+      "color": "brown",
+      "location": "Tbilisi, Marjanishvili",
+      "description": "Full-size steel-string acoustic guitar with gig bag and tuner. Free to borrow for practice or jam sessions.",
+      "images": [
+        "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=900&q=80"
+      ],
+      "isDemo": true,
+      "status": "active",
+      "createdAt": "2026-12-28T10:04:00.807Z"
+    },
+    {
+      "id": "i-21",
+      "ownerId": "u-2",
+      "title": "Adjustable Dumbbell Set (2x20 kg)",
+      "category": "sports",
+      "type": "share",
+      "price": 0,
+      "currency": "GEL",
+      "condition": "good",
+      "color": "black",
+      "location": "Batumi, New Boulevard",
+      "description": "Cast-iron adjustable dumbbells with rubber grip. Available to share locally with neighbors.",
+      "images": [
+        "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=900&q=80"
+      ],
+      "isDemo": true,
+      "status": "active",
+      "createdAt": "2026-12-28T09:49:00.807Z"
+    },
+    {
+      "id": "i-22",
+      "ownerId": "u-4",
+      "title": "Tabletop Espresso Maker & Grinder",
+      "category": "home",
+      "type": "swap",
+      "price": 0,
+      "currency": "GEL",
+      "condition": "like_new",
+      "color": "gray",
+      "location": "Tbilisi, Saburtalo",
+      "description": "Stainless steel espresso machine in excellent condition. Would swap for an air purifier or projector.",
+      "images": [
+        "https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?auto=format&fit=crop&w=900&q=80"
+      ],
+      "isDemo": true,
+      "status": "active",
+      "createdAt": "2026-12-28T09:34:00.807Z"
+    },
+    {
+      "id": "i-23",
+      "ownerId": "u-3",
+      "title": "Black Leather Backpack",
+      "category": "accessories",
+      "type": "lost",
+      "price": 0,
+      "currency": "GEL",
+      "condition": "good",
+      "color": "black",
+      "location": "Tbilisi, Vake Park",
+      "description": "Lost a black leather backpack near Vake Park fountain with a notebook and small silver keychain inside.",
+      "images": [
+        "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80"
+      ],
+      "isDemo": true,
+      "status": "active",
+      "createdAt": "2026-12-28T09:19:00.807Z"
+    },
+    {
+      "id": "i-24",
+      "ownerId": "u-1",
+      "title": "Found Black Leather Backpack",
+      "category": "accessories",
+      "type": "found",
+      "price": 0,
+      "currency": "GEL",
+      "condition": "good",
+      "color": "black",
+      "location": "Tbilisi, Vake Park",
+      "description": "Found a black leather backpack on a bench near the Vake Park fountain containing a notebook and keychain.",
+      "images": [
+        "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80"
+      ],
+      "isDemo": true,
+      "status": "active",
+      "createdAt": "2026-12-28T09:04:00.807Z"
+    },
+    {
+      "id": "i-25",
+      "ownerId": "u-2",
+      "title": "Lost Blue iPhone 14",
+      "category": "phones",
+      "type": "lost",
+      "price": 0,
+      "currency": "GEL",
+      "condition": "like_new",
+      "color": "blue",
+      "location": "Batumi, Boulevard",
+      "description": "Lost my blue iPhone 14 smartphone near the seaside boulevard benches in the evening.",
+      "images": [
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=80"
+      ],
+      "isDemo": true,
+      "status": "active",
+      "createdAt": "2026-12-28T08:49:00.807Z"
+    },
+    {
+      "id": "i-26",
+      "ownerId": "u-3",
+      "title": "Found Blue iPhone 14",
+      "category": "phones",
+      "type": "found",
+      "price": 0,
+      "currency": "GEL",
+      "condition": "good",
+      "color": "blue",
+      "location": "Batumi, Boulevard",
+      "description": "Found a blue iPhone 14 smartphone on a bench along the Batumi boulevard.",
+      "images": [
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=80"
+      ],
+      "isDemo": true,
+      "status": "active",
+      "createdAt": "2026-12-28T08:34:00.807Z"
+    }
+  ],
+  "favorites": [
+    {
+      "userId": "u-1",
+      "itemId": "i-2"
+    },
+    {
+      "userId": "u-1",
+      "itemId": "i-5"
+    },
+    {
+      "userId": "u-1",
+      "itemId": "i-7"
+    }
+  ],
+  "messages": [
+    {
+      "id": "m-1",
+      "fromId": "u-2",
+      "toId": "u-1",
+      "itemId": "i-24",
+      "text": "Hello! I think the backpack you found in Vake Park belongs to my friend.",
+      "createdAt": "2026-12-28T14:09:00.807Z",
+      "read": false
+    },
+    {
+      "id": "m-2",
+      "fromId": "u-3",
+      "toId": "u-1",
+      "itemId": "i-1",
+      "text": "Hi Giorgi, are the Sony headphones available this weekend?",
+      "createdAt": "2026-12-28T14:24:00.807Z",
+      "read": false
+    }
+  ],
+  "reports": [
+    {
+      "id": "r-1",
+      "itemId": "i-1",
+      "reporterId": "u-3",
+      "reason": "Please confirm the daily rental deposit terms in the description.",
+      "status": "open",
+      "createdAt": "2026-12-28T12:49:00.807Z"
+    }
+  ],
+  "activity": [
+    {
+      "id": "a-1798469341219-392",
+      "type": "admin",
+      "text": "User removed: u-1798469341142",
+      "createdAt": "2026-12-28T14:49:01.219Z"
+    },
+    {
+      "id": "a-1798469341197-596",
+      "type": "item",
+      "text": "Listing deleted: Real User Laptop",
+      "createdAt": "2026-12-28T14:49:01.197Z"
+    },
+    {
+      "id": "a-1798469341165-363",
+      "type": "item",
+      "text": "New community listing created: Real User Laptop",
+      "createdAt": "2026-12-28T14:49:01.165Z"
+    },
+    {
+      "id": "a-1798469341143-175",
+      "type": "user",
+      "text": "New user registered: Test User",
+      "createdAt": "2026-12-28T14:49:01.143Z"
+    },
+    {
+      "id": "a-1",
+      "type": "system",
+      "text": "LOOPLY database seeded with 26 demo listings",
+      "createdAt": "2026-12-28T14:44:00.807Z"
+    },
+    {
+      "id": "a-2",
+      "type": "item",
+      "text": "Smart Match paired Lost & Found Black Leather Backpacks (98%)",
+      "createdAt": "2026-12-28T14:34:00.807Z"
+    },
+    {
+      "id": "a-3",
+      "type": "item",
+      "text": "Smart Match paired Lost & Found Blue iPhone 14 (96%)",
+      "createdAt": "2026-12-28T14:19:00.807Z"
+    }
+  ]
+}
